@@ -1,0 +1,45 @@
+# Caesar Cipher – Python
+
+## About the Project
+This project implements the Caesar Cipher technique using Python. It allows users to encode (encrypt) and decode (decrypt) secret messages by shifting letters in the alphabet.
+
+## Features
+- Encode messages using a shift number.
+- Decode encrypted messages.
+- Supports spaces and special characters.
+- Allows users to continue encoding and decoding multiple messages.
+- Displays an ASCII art logo using a separate Python file.
+
+## Technologies Used
+- Python 3
+
+## Project Structure
+```text
+caesar-cipher-python/
+│
+├── main.py
+├── art.py
+└── README.md
+```
+
+## How to Run
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Run `main.py`.
+4. Choose encode or decode.
+5. Enter your message and shift number.
+
+## Learning Outcome
+Through this project, I practised:
+- Python functions
+- Loops and conditional statements
+- Lists and string manipulation
+- User input and type conversion
+- Importing modules
+- Modulo operator
+
+## Course
+100 Days of Code: The Complete Python Pro Bootcamp – Day 8
+
+---
+**Author:** Darshinee
